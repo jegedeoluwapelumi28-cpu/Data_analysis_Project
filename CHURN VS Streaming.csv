@@ -1,0 +1,11 @@
+StreamingMovies,StreamingTV,Churn,Total_Customers
+No,No,No,1322
+No,No,Yes,695
+No,Yes,No,521
+No,Yes,Yes,243
+"No internet service","No internet service",No,1407
+"No internet service","No internet service",Yes,113
+Yes,No,No,545
+Yes,No,Yes,247
+Yes,Yes,No,1368
+Yes,Yes,Yes,571
